@@ -82,4 +82,51 @@
 
   markFresh();
   setInterval(markFresh, 60 * 1000);
+
+  /* ── 見本：ポートフォリオの表から書き換える ─────────
+     karisyacho.github.io の「自分で更新できる形」の見本が、このページを
+     iframe で開いて値を送ってくる。変わるのは見ている人の画面の中だけ。
+     送り手は決めた場所だけ。値は textContent で入れるので中身は解釈しない。 */
+  var PREVIEW_FROM = ['https://karisyacho.github.io', 'http://localhost:4190', 'http://localhost:4173'];
+
+  window.addEventListener('message', function (e) {
+    if (PREVIEW_FROM.indexOf(e.origin) < 0) return;
+    var d = e.data;
+    if (!d || d.type !== 'sheet-preview' || typeof d.values !== 'object') return;
+
+    var els = document.querySelectorAll('[data-sheet]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i], key = el.getAttribute('data-sheet');
+      if (!Object.prototype.hasOwnProperty.call(d.values, key)) continue;
+      var v = String(d.values[key]).replace(/\s+$/, '');
+      var box = el.closest('[data-sheet-box]');
+      if (el.hasAttribute('data-sheet-hide-empty') && v === '') {
+        if (box) box.hidden = true; else el.hidden = true;
+        continue;
+      }
+      el.textContent = v;
+      if (box) box.hidden = false;
+      if (key === d.changed) {
+        var mark = box || el;
+        mark.classList.remove('is-updated'); void mark.offsetWidth; mark.classList.add('is-updated');
+      }
+    }
+
+    /* 変えたところが見えるように、そこまでスクロールする */
+    if (d.changed) {
+      var target = document.querySelector('[data-sheet="' + d.changed + '"]');
+      if (target) {
+        var block = (target.closest('[data-sheet-box]') || target);
+        /* scrollIntoView だと iframe の外（ポートフォリオ側）まで動くので、このページの中だけで動かす */
+        var r = block.getBoundingClientRect();
+        var y = window.pageYOffset + r.top - (window.innerHeight - r.height) / 2;
+        window.scrollTo({ top: Math.max(0, y), behavior: reduce ? 'auto' : 'smooth' });
+        /* 途中の節は見えたときに出る作りなので、飛んだ先の節はすぐ出しておく */
+        var sec = block.closest('.reveal') || (block.closest('section') && block.closest('section').querySelector('.reveal'));
+        if (sec) sec.classList.add('is-in');
+        var rv = block.closest('section') ? block.closest('section').querySelectorAll('.reveal') : [];
+        for (var q = 0; q < rv.length; q++) rv[q].classList.add('is-in');
+      }
+    }
+  });
 })();

@@ -306,6 +306,25 @@ p:last-child { margin-bottom: 0; }
   border-inline-start: 2px solid var(--bake);
 }
 
+/* ── お知らせ（表で書き換える帯） ─────────────── */
+.notice {
+  display: inline-flex; align-items: baseline; gap: .8em;
+  max-width: 34em; margin: 0 0 1.6rem;
+  padding: .7em 1em; background: var(--bake); color: var(--paper3);
+  font-size: .86rem; line-height: 1.8;
+}
+.notice[hidden] { display: none; }
+.notice__tag {
+  flex: none; font-size: .68rem; letter-spacing: .14em;
+  border: 1px solid rgba(247,242,233,.55); padding: 0 .5em;
+}
+.notice__text { white-space: pre-line; }
+[data-sheet] { white-space: pre-line; }
+.is-updated { animation: sheet-flash 1.4s ease; }
+@keyframes sheet-flash { from { background: rgba(185,106,42,.35); } to { background: transparent; } }
+.notice.is-updated { animation: none; }
+@media (prefers-reduced-motion: reduce) { .is-updated { animation: none; } }
+
 /* ── 営業案内 ─────────────────────────────── */
 .info { margin: clamp(28px, 4vw, 44px) 0 0; max-width: 46em; }
 .info > div {

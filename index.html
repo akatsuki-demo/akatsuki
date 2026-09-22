@@ -47,6 +47,8 @@
     </picture>
 
     <div class="hero__body wrap">
+      <!-- お知らせ：表（sheet-sync）かポートフォリオの見本から入る。空なら出さない -->
+      <p class="notice" data-sheet-box hidden><span class="notice__tag">お知らせ</span><span class="notice__text" data-sheet="お知らせ" data-sheet-hide-empty></span></p>
       <p class="label">04:40 — STILL DARK</p>
       <h1 class="hero__h" id="hero-h">まだ暗いうちに、<br>火を入れる。</h1>
       <p class="hero__sub">パンと珈琲　暁　—　東京・西荻窪。<br>朝五時にひらいて、昼二時に閉めます。</p>
@@ -157,8 +159,8 @@
     </div>
     <div class="wrap">
       <dl class="info reveal">
-        <div><dt>営業時間</dt><dd>5:00 — 14:00<br><span class="info__note">パンが売り切れた時点で閉めます。昼前に終わる日もあります。</span></dd></div>
-        <div><dt>定休日</dt><dd>日曜・月曜</dd></div>
+        <div><dt>営業時間</dt><dd><span data-sheet="営業時間">5:00 — 14:00</span><br><span class="info__note" data-sheet="営業時間の補足">パンが売り切れた時点で閉めます。昼前に終わる日もあります。</span></dd></div>
+        <div><dt>定休日</dt><dd data-sheet="定休日">日曜・月曜</dd></div>
         <div><dt>場所</dt><dd>東京都杉並区西荻北<br><span class="info__note">西荻窪駅 北口から徒歩6分</span></dd></div>
         <div><dt>電話</dt><dd><a href="tel:0300000000">03-0000-0000</a><br><span class="info__note">焼いている間は出られません</span></dd></div>
       </dl>
