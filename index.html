@@ -1,182 +1,534 @@
-<!doctype html>
-<html lang="ja">
-<head>
+<!DOCTYPE html><html lang="ja"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>パンと珈琲 暁｜東京・西荻窪　朝五時から昼二時まで</title>
-<meta name="description" content="暁は、夜明けより前のまだ暗い時間を指す言葉です。客が来る時間ではなく、店が火を入れる時間を屋号にしました。東京・西荻窪のパンと珈琲の店。朝五時開店、昼二時閉店。売り切れ次第閉めます。">
-<meta name="theme-color" content="#141B26">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="パンと珈琲 暁">
-<meta property="og:description" content="客が来る時間ではなく、店が火を入れる時間を屋号にしました。東京・西荻窪。朝五時から昼二時まで。">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500&family=Zen+Antique&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js');</script>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>暁 AKATSUKI | BREAD &amp; COFFEE</title>
+
+<meta name="description" content="暁 AKATSUKI。朝の光とともに焼くパンと珈琲の店を想定したウェブサイト。">
+<meta name="theme-color" content="#121314">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/fonts/serif.css">
+<link rel="stylesheet" href="assets/layout.css">
+<link rel="stylesheet" href="assets/site.css">
+<script defer="" src="assets/site.js"></script>
 </head>
-<body>
+<body class="bg-sumi text-neutral-800 antialiased selection:bg-stone-700 selection:text-white">
 
-<a class="skip" href="#main">本文へ移動</a>
+<a class="skip-link" href="#main">本文へ移動</a><header class="w-full bg-[#0d0e0f] text-neutral-200 border-b border-stone-800 sticky top-0 z-50 bakery-header">
+<div class="max-w-[1240px] mx-auto px-6 h-20 flex items-center justify-between bakery-topbar">
 
-<header class="head band--night" id="top">
-  <a class="head__logo" href="#top" aria-label="パンと珈琲 暁　ホームへ">
-    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
-      <path d="M2 16h20" fill="none" stroke="currentColor" stroke-width="1.4"/>
-      <path d="M5 16a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.4"/>
-      <path d="M12 3v3M4.2 6.2l2 2M19.8 6.2l-2 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-    </svg>
-    <span class="head__name">暁</span>
-    <span class="head__latin">AKATSUKI</span>
-  </a>
-  <nav class="head__nav" aria-label="ページ内">
-    <a href="#bread">今日のパン</a>
-    <a href="#coffee">珈琲</a>
-    <a href="#hours">営業時間</a>
-  </nav>
-</header>
+<a class="flex items-center gap-4 group bakery-brand" href="#hero" aria-label="暁 トップへ">
+<span class="text-3xl font-normal tracking-wider text-white">暁</span>
+<div class="flex flex-col text-[10px] tracking-[0.28em] text-neutral-400 font-light border-l border-neutral-700 pl-3">
+<span>AKATSUKI</span>
+<span class="text-[9px] text-neutral-500 tracking-[0.2em] mt-0.5">BREAD &amp; COFFEE</span>
+</div>
+</a>
 
-<main id="main">
+<nav class="hidden md:flex items-center gap-10 text-[13px] tracking-widest text-neutral-300 bakery-desktop-menu" aria-label="メインナビゲーション">
+<a class="hover:text-amber-100 transition-colors" href="#hero">ホーム</a>
+<a class="hover:text-amber-100 transition-colors" href="#bread">今日のパン</a>
+<a class="hover:text-amber-100 transition-colors" href="#coffee">珈琲</a>
+<a class="hover:text-amber-100 transition-colors" href="#about">お店について</a>
+<a class="hover:text-amber-100 transition-colors" href="#access">店舗情報・アクセス</a>
+</nav>
 
-  <!-- 04:40 —————————————————————————— -->
-  <section class="hero band--night" aria-labelledby="hero-h">
-    <picture class="hero__bg">
-      <source srcset="assets/dawn.webp" type="image/webp">
-      <img src="assets/dawn.jpg" alt="" width="1600" height="1060" fetchpriority="high" decoding="async">
-    </picture>
+<div class="header-actions">
+<button type="button" data-reserve="" class="inline-flex items-center gap-2 border border-stone-600 hover:border-stone-400 text-stone-300 hover:text-white px-5 py-2.5 text-xs tracking-widest transition-all"><svg class="w-4 h-4 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg><span>お取り置きデモ</span></button>
+<details class="bakery-mobile-menu"><summary>目次</summary><nav aria-label="メインナビゲーション">
+<a class="hover:text-amber-100 transition-colors" href="#hero">ホーム</a>
+<a class="hover:text-amber-100 transition-colors" href="#bread">今日のパン</a>
+<a class="hover:text-amber-100 transition-colors" href="#coffee">珈琲</a>
+<a class="hover:text-amber-100 transition-colors" href="#about">お店について</a>
+<a class="hover:text-amber-100 transition-colors" href="#access">店舗情報・アクセス</a>
+</nav></details></div>
+</div>
+<div class="reading-rule" aria-hidden="true"></div></header><nav class="bakery-phone-dock" aria-label="店舗情報とお取り置き"><a href="#visit">店舗情報</a><button type="button" data-reserve="">お取り置きデモ</button></nav>
 
-    <div class="hero__body wrap">
-      <!-- お知らせ：表（sheet-sync）かポートフォリオの見本から入る。空なら出さない -->
-      <p class="notice" data-sheet-box hidden><span class="notice__tag">お知らせ</span><span class="notice__text" data-sheet="お知らせ" data-sheet-hide-empty></span></p>
-      <p class="label">04:40 — STILL DARK</p>
-      <h1 class="hero__h" id="hero-h">まだ暗いうちに、<br>火を入れる。</h1>
-      <p class="hero__sub">パンと珈琲　暁　—　東京・西荻窪。<br>朝五時にひらいて、昼二時に閉めます。</p>
-      <p class="hero__cta">
-        <a class="btn" href="#bread">今日のパンを見る</a>
-        <a class="btn btn--ghost" href="#hours">営業時間と地図</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- 05:00 —————————————————————————— -->
-  <section class="sect band--night" aria-labelledby="oven-h">
-    <div class="wrap col reveal">
-      <p class="label">05:00 — THE OVEN</p>
-      <h2 class="h2" id="oven-h">窯があたたまるまで、<br>四十分かかります</h2>
-      <p>石窯は、火を入れてすぐには使えません。底の石に熱がまわって、手をかざしたときの返りが変わるまで、だいたい四十分。その間に生地を分割して、丸めて、ならべます。</p>
-      <p>ですから、開店の時刻は窯が決めています。こちらの都合ではありません。五時に扉を開けるためには、四時四十分に火が入っていないと間に合わない。それだけの話です。</p>
-    </div>
-  </section>
-
-  <!-- 05:00 夜が明ける ————————————————— -->
-  <div class="dawnbreak" aria-hidden="true">
-    <p class="dawnbreak__label">05:00</p>
-    <div class="dawnbreak__horizon"></div>
-    <p class="dawnbreak__jp">夜が明ける</p>
+<main id="main" tabindex="-1"><section class="relative min-h-[640px] md:min-h-[720px] flex items-center justify-center text-white overflow-hidden" id="hero">
+  
+  <div class="absolute inset-0 w-full h-full z-0 hero-art">
+    <picture class="hero-picture"><source media="(max-width: 42rem) and (orientation: portrait)" srcset="assets/images/01-mobile.jpg" width="752" height="941"><img alt="パンを焼き上げる女性職人とオーブン" class="w-full h-full object-cover object-center hero-photo" src="assets/images/01.jpg" width="1672" height="941" fetchpriority="high"></picture>
+    
+    <div class="absolute inset-0 bg-gradient-to-r from-black/75 via-black/30 to-transparent hero-shade"></div>
   </div>
 
-  <!-- 07:00 —————————————————————————— -->
-  <section class="sect band--day" id="bread" aria-labelledby="bread-h">
-    <div class="wrap col reveal">
-      <p class="label">07:00 — TODAY'S BREAD</p>
-      <h2 class="h2" id="bread-h">焼き上がりの時刻で<br>並べています</h2>
-      <p class="lead">品書きの順は、値段でも人気でもなく、窯から出てくる順です。早い時間に来ると、後ろのほうはまだありません。遅い時間に来ると、前のほうがもうありません。</p>
-    </div>
-
-    <div class="wrap">
-      <ul class="menu reveal" id="menu">
-        <li class="menu__row" data-out="05:40">
-          <span class="menu__time">05:40</span>
-          <span class="menu__name"><span class="menu__label">角食パン</span><span class="menu__note">一斤／半斤</span></span>
-          <span class="menu__price">¥620 / ¥340</span>
-        </li>
-        <li class="menu__row" data-out="06:20">
-          <span class="menu__time">06:20</span>
-          <span class="menu__name"><span class="menu__label">塩バターロール</span><span class="menu__note">焼きたてが一番かたい</span></span>
-          <span class="menu__price">¥190</span>
-        </li>
-        <li class="menu__row" data-out="07:00">
-          <span class="menu__time">07:00</span>
-          <span class="menu__name"><span class="menu__label">バゲット</span><span class="menu__note">前日から冷やした生地</span></span>
-          <span class="menu__price">¥380</span>
-        </li>
-        <li class="menu__row" data-out="08:30">
-          <span class="menu__time">08:30</span>
-          <span class="menu__name"><span class="menu__label">カンパーニュ</span><span class="menu__note">四分の一から切り売り</span></span>
-          <span class="menu__price">¥1,080</span>
-        </li>
-        <li class="menu__row" data-out="10:00">
-          <span class="menu__time">10:00</span>
-          <span class="menu__name"><span class="menu__label">くるみとレーズン</span><span class="menu__note">水曜と土曜だけ</span></span>
-          <span class="menu__price">¥480</span>
-        </li>
-        <li class="menu__row" data-out="11:30">
-          <span class="menu__time">11:30</span>
-          <span class="menu__name"><span class="menu__label">あんバターサンド</span><span class="menu__note">その日のバゲットで</span></span>
-          <span class="menu__price">¥420</span>
-        </li>
-      </ul>
-      <p class="menu__foot">売り切れ次第、その品は終わりです。取り置きは承っていません。</p>
-    </div>
-  </section>
-
-  <!-- 09:30 —————————————————————————— -->
-  <section class="sect band--day" id="coffee" aria-labelledby="coffee-h">
-    <div class="split wrap reveal">
-      <div class="split__text">
-        <p class="label">09:30 — COFFEE</p>
-        <h2 class="h2" id="coffee-h">珈琲は、<br>二種類だけです</h2>
-        <p>浅いのと、深いの。その日に挽いて、一杯ずつ落とします。どちらもパンに合わせて選んだので、豆の産地を覚えていただく必要はありません。「浅いほう」「深いほう」で通じます。</p>
-        <dl class="spec">
-          <div><dt>浅いほう</dt><dd>酸のあるほう。バゲットと。<b>¥520</b></dd></div>
-          <div><dt>深いほう</dt><dd>苦いほう。あんバターと。<b>¥520</b></dd></div>
-        </dl>
+  
+  <div class="relative z-10 max-w-[1240px] w-full mx-auto px-6 py-24 md:py-32 flex flex-col justify-center items-start hero-content">
+    <div class="max-w-2xl">
+      
+      <div class="flex items-center gap-3 mb-8 hero-lockup">
+        <span class="text-5xl md:text-6xl font-light tracking-wide text-white drop-shadow-sm">暁</span>
+        <div class="text-[11px] md:text-[12px] tracking-[0.25em] text-stone-200 leading-tight border-l border-stone-500/60 pl-3.5">
+          AKATSUKI
+          <div class="text-[9px] text-stone-300 tracking-[0.18em] mt-0.5">BREAD &amp; COFFEE</div>
+        </div>
+        <span class="red-seal ml-2 font-serif text-[11px] px-1.5 py-0.5 bg-black/30 border-[#c44338] text-[#ff7b70]">暁</span>
       </div>
-      <picture class="split__img">
-        <source srcset="assets/coffee.webp" type="image/webp">
-        <img src="assets/coffee.jpg" alt="ドリップで一杯ずつ落としている珈琲" width="1000" height="1250" loading="lazy" decoding="async">
-      </picture>
-    </div>
-  </section>
 
-  <!-- 11:00 —————————————————————————— -->
-  <section class="sect band--day" aria-labelledby="name-h">
-    <div class="wrap col reveal">
-      <p class="label">11:00 — THE NAME</p>
-      <h2 class="h2" id="name-h">暁は、夜明けより<br>前の時間です</h2>
-      <p>「暁」という言葉は、明け方そのものではなく、その少し前、空がまだ暗いうちを指します。人が起きてくるより早い時間です。</p>
-      <p class="pull">客が来る時間ではなく、店が始まる時間を、名前にしました。</p>
-      <p>店をひらくとき、看板に何を書くか迷いました。パンの名前でも、土地の名前でもよかったのですが、結局いちばん長くこの店にいる時間の名をつけました。四時四十分から五時までの、誰も来ない二十分のことです。</p>
-    </div>
-  </section>
+      
+      <h1 class="text-3xl md:text-5xl font-light tracking-widest leading-relaxed md:leading-tight mb-8 text-stone-100 drop-shadow hero-heading"><span>一日の始まりに、</span><span>焼きたての幸せを。</span></h1>
 
-  <!-- 14:00 —————————————————————————— -->
-  <section class="sect band--day" id="hours" aria-labelledby="hours-h">
-    <div class="wrap col reveal">
-      <p class="label">14:00 — CLOSING</p>
-      <h2 class="h2" id="hours-h">昼二時、<br>あるいは売り切れまで</h2>
-    </div>
-    <div class="wrap">
-      <dl class="info reveal">
-        <div><dt>営業時間</dt><dd><span data-sheet="営業時間">5:00 — 14:00</span><br><span class="info__note" data-sheet="営業時間の補足">パンが売り切れた時点で閉めます。昼前に終わる日もあります。</span></dd></div>
-        <div><dt>定休日</dt><dd data-sheet="定休日">日曜・月曜</dd></div>
-        <div><dt>場所</dt><dd>東京都杉並区西荻北<br><span class="info__note">西荻窪駅 北口から徒歩6分</span></dd></div>
-        <div><dt>電話</dt><dd><a href="tel:0300000000">03-0000-0000</a><br><span class="info__note">焼いている間は出られません</span></dd></div>
-      </dl>
-      <p class="menu__foot">この店は実在しません。住所・電話番号は架空のものです。</p>
-    </div>
-  </section>
+      
+      <p class="text-xs md:text-sm leading-loose md:leading-loose text-stone-200 mb-10 max-w-lg tracking-wider font-light drop-shadow hero-introduction">暁（あかつき）は、朝の光とともに、<br>焼きたてのパンと珈琲を届ける店です。</p>
 
-</main>
-
-<footer class="foot band--day">
-  <div class="wrap foot__in">
-    <p class="foot__mark"><span class="foot__name">暁</span><span class="foot__latin">AKATSUKI — BREAD &amp; COFFEE</span></p>
-    <p class="foot__note">架空のベーカリーを題材にしたデザイン習作です。実在する店舗・団体とは関係ありません。写真の出典は <a href="CREDITS.md">CREDITS.md</a> に記載しています。</p>
+      
+      <div class="flex flex-wrap gap-4 pt-2 hero-actions">
+        <a class="bg-white/95 text-stone-900 hover:bg-white text-xs px-6 py-3.5 tracking-widest flex items-center gap-2 transition shadow-lg backdrop-blur-sm font-medium" href="#bread">
+          <svg class="w-3.5 h-3.5 text-stone-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+          </svg>
+          今日のパンを見る
+          <span class="text-[10px] ml-1">›</span>
+        </a>
+        <button type="button" data-reserve="" class="border border-white/60 bg-black/40 hover:bg-black/60 text-white text-xs px-6 py-3.5 tracking-widest flex items-center gap-2 transition backdrop-blur-sm shadow-lg"><svg class="w-3.5 h-3.5 text-stone-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+          </svg><span>お取り置きデモ</span></button>
+      </div>
+    </div>
   </div>
-</footer>
+<div class="bakery-loader" aria-hidden="true" hidden=""><div><span class="loading-seal">暁</span><span class="loading-name">AKATSUKI</span><span class="loading-line"></span></div></div></section><section class="bg-[#0b0c0d] border-y border-stone-800/80 text-stone-300 text-xs py-4 day-notices">
+<div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center notice-grid">
 
-<script src="script.js" defer></script>
-</body>
-</html>
+<div class="flex items-center gap-3">
+<svg class="w-4 h-4 text-stone-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9" stroke-width="1.5"></circle>
+<path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div class="text-[11px] text-stone-400 tracking-wider">営業時間（見本）</div>
+<div class="font-medium text-white tracking-widest">8:00 – 18:00</div>
+<div class="text-[10px] text-stone-500">パンがなくなり次第終了</div>
+</div>
+</div>
+
+<div class="flex items-center gap-3 border-stone-800 lg:border-l lg:pl-6">
+<svg class="w-4 h-4 text-stone-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<rect height="18" rx="2" stroke-width="1.5" width="18" x="3" y="4"></rect>
+<path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div class="text-[11px] text-stone-400 tracking-wider">定休日（見本）</div>
+<div class="font-medium text-white tracking-widest">毎週月曜日</div>
+<div class="text-[10px] text-stone-500">祝日の場合は翌火曜日</div>
+</div>
+</div>
+
+<div class="flex items-center gap-3 border-stone-800 lg:border-l lg:pl-6">
+<svg class="w-4 h-4 text-stone-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div class="text-[11px] text-stone-400 tracking-wider">アクセス（見本）</div>
+<div class="font-medium text-white tracking-wider"><a class="notice-access" href="#visit">最寄り駅から徒歩5分</a></div>
+<div class="text-[10px] text-stone-500">渋谷区上原周辺を想定</div>
+</div>
+</div>
+
+<div class="flex items-center gap-3 border-stone-800 lg:border-l lg:pl-6">
+<svg class="w-4 h-4 text-amber-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div class="text-[11px] text-stone-400 tracking-wider">当日分の受付終了（見本）</div>
+<div class="text-[11px] text-stone-300">バゲット・くるみレーズン</div>
+<div class="text-[11px] text-red-400 tracking-wide">予約済みの方へのお渡しのみ</div>
+</div>
+</div>
+</div>
+</section><section class="bg-[#f5efe6] py-20 text-neutral-800 relative" id="bread">
+<div class="max-w-[1240px] mx-auto px-6">
+
+<div class="flex flex-col md:flex-row md:items-baseline justify-between border-b border-stone-300 pb-5 mb-10">
+<div class="flex items-baseline gap-4 bread-heading">
+<h2 class="text-3xl font-medium tracking-widest text-neutral-900" data-reveal="text">今日のパン</h2>
+<span class="text-stone-400 text-sm hidden md:inline">|</span>
+<p class="text-xs tracking-wider text-stone-600" data-reveal="text">朝8時から、焼き上がった順に店頭へ。</p>
+</div>
+<a class="text-xs text-stone-700 hover:text-stone-900 tracking-widest flex items-center gap-1 mt-3 md:mt-0 font-medium bread-shortcut" href="#menu">焼き上がり時間を見る <span aria-hidden="true">↓</span></a>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 bread-grid" id="menu">
+
+<article class="bg-transparent group bread-card">
+<div class="relative overflow-hidden rounded-sm aspect-[16/10] bg-stone-200 shadow-sm mb-3.5 bread-frame">
+<span class="absolute top-3 left-3 bg-black/75 text-white text-[11px] px-2.5 py-0.5 tracking-wider z-10 font-mono bread-time"><time datetime="08:00">8:00</time>から</span>
+<img alt="角食パン" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" src="assets/images/02.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="bread">
+</div>
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-semibold tracking-wider text-neutral-900" data-reveal="text">角食パン</h3>
+<span class="font-serif text-sm tracking-widest text-neutral-800 font-semibold">¥480</span>
+</div>
+<p class="text-xs text-stone-600 leading-relaxed font-light" data-reveal="text">
+            しっとり、もっちり。毎日食べたくなる暁の定番の食パン。
+          </p>
+</article>
+
+<article class="bg-transparent group bread-card">
+<div class="relative overflow-hidden rounded-sm aspect-[16/10] bg-stone-200 shadow-sm mb-3.5 bread-frame">
+<span class="absolute top-3 left-3 bg-black/75 text-white text-[11px] px-2.5 py-0.5 tracking-wider z-10 font-mono bread-time"><time datetime="08:30">8:30</time>から</span>
+<img alt="塩バターロール" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" src="assets/images/03.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="bread">
+</div>
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-semibold tracking-wider text-neutral-900" data-reveal="text">塩バターロール</h3>
+<span class="font-serif text-sm tracking-widest text-neutral-800 font-semibold">¥240</span>
+</div>
+<p class="text-xs text-stone-600 leading-relaxed font-light" data-reveal="text">
+            発酵バターの香りと、ほどよい塩味。外は香ばしく、中はふんわりやわらかく。
+          </p>
+</article>
+
+<article class="bg-transparent group bread-card">
+<div class="relative overflow-hidden rounded-sm aspect-[16/10] bg-stone-200 shadow-sm mb-3.5 bread-frame">
+<span class="absolute top-3 left-3 bg-black/75 text-white text-[11px] px-2.5 py-0.5 tracking-wider z-10 font-mono bread-time"><time datetime="09:00">9:00</time>から</span>
+<img alt="バゲット" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" src="assets/images/04.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="bread">
+<span class="bread-sold">受付終了</span></div>
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-semibold tracking-wider text-neutral-900" data-reveal="text">バゲット</h3>
+<span class="font-serif text-sm tracking-widest text-neutral-800 font-semibold">¥360</span>
+</div>
+<p class="text-xs text-stone-600 leading-relaxed font-light" data-reveal="text">
+            香ばしいクラストと、軽やかな口どけ。食事にも、チーズにもよく合います。
+          </p>
+</article>
+
+<article class="bg-transparent group bread-card">
+<div class="relative overflow-hidden rounded-sm aspect-[16/10] bg-stone-200 shadow-sm mb-3.5 bread-frame">
+<span class="absolute top-3 left-3 bg-black/75 text-white text-[11px] px-2.5 py-0.5 tracking-wider z-10 font-mono bread-time"><time datetime="09:30">9:30</time>から</span>
+<img alt="カンパーニュ" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" src="assets/images/05.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="bread">
+</div>
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-semibold tracking-wider text-neutral-900" data-reveal="text">カンパーニュ</h3>
+<span class="font-serif text-sm tracking-widest text-neutral-800 font-semibold">¥680</span>
+</div>
+<p class="text-xs text-stone-600 leading-relaxed font-light" data-reveal="text">
+            小麦の豊かな風味と、ほどよい酸味。ゆっくりと発酵させた、味わい深い一品。
+          </p>
+</article>
+
+<article class="bg-transparent group bread-card">
+<div class="relative overflow-hidden rounded-sm aspect-[16/10] bg-stone-200 shadow-sm mb-3.5 bread-frame">
+<span class="absolute top-3 left-3 bg-black/75 text-white text-[11px] px-2.5 py-0.5 tracking-wider z-10 font-mono bread-time"><time datetime="10:00">10:00</time>から</span>
+<img alt="くるみレーズン" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" src="assets/images/06.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="bread">
+<span class="bread-sold">受付終了</span></div>
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-semibold tracking-wider text-neutral-900" data-reveal="text">くるみレーズン</h3>
+<span class="font-serif text-sm tracking-widest text-neutral-800 font-semibold">¥420</span>
+</div>
+<p class="text-xs text-stone-600 leading-relaxed font-light" data-reveal="text">
+            香ばしいくるみと、ふっくらとしたレーズン。素朴で味わいのある人気の組み合わせ。
+          </p>
+</article>
+
+<article class="bg-transparent group bread-card">
+<div class="relative overflow-hidden rounded-sm aspect-[16/10] bg-stone-200 shadow-sm mb-3.5 bread-frame">
+<span class="absolute top-3 left-3 bg-black/75 text-white text-[11px] px-2.5 py-0.5 tracking-wider z-10 font-mono bread-time"><time datetime="10:30">10:30</time>から</span>
+<img alt="あんバターサンド" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" src="assets/images/07.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="bread">
+</div>
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-semibold tracking-wider text-neutral-900" data-reveal="text">あんバターサンド</h3>
+<span class="font-serif text-sm tracking-widest text-neutral-800 font-semibold">¥380</span>
+</div>
+<p class="text-xs text-stone-600 leading-relaxed font-light" data-reveal="text">
+            上品な甘さのあんこと、コクのあるバター。和と洋が調和する、人気のサンド。
+          </p>
+</article>
+</div><div class="bread-reserve"><p data-reveal="text">パンの価格、焼き上がり時間、受付状況は見本です。</p><button class="bread-reserve-button" type="button" data-reserve="">お取り置きデモを試す</button></div>
+</div>
+</section><section class="bg-[#111213] text-stone-200 py-16 border-t border-b border-stone-800" id="coffee">
+<div class="max-w-[1240px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+<div class="lg:col-span-4">
+<h2 class="text-3xl font-normal tracking-widest text-white mb-4" data-reveal="text">珈琲</h2>
+<p class="text-sm font-light text-stone-300 leading-loose tracking-wider" data-reveal="text">
+            パンのための、<br>
+            やさしい一杯。
+          </p>
+</div>
+
+<div class="lg:col-span-4 flex justify-center">
+<div class="relative w-full max-w-[340px] aspect-square rounded-full overflow-hidden border-2 border-stone-700/60 shadow-2xl coffee-frame">
+<img alt="湯気立つ珈琲マグカップとコーヒー豆" class="w-full h-full object-cover" src="assets/images/08.jpg" width="512" height="288" loading="lazy" decoding="async" data-reveal="coffee">
+</div>
+</div>
+
+<div class="lg:col-span-4 lg:pl-6 text-stone-300 text-xs">
+<p class="leading-relaxed text-stone-400 font-light mb-8" data-reveal="text">
+            パンの風味を引き立てるために、<br>
+            すっきりとした飲み口の珈琲をご用意しています。<br>
+            朝のひとときに、焼きたてのパンとともにどうぞ。
+          </p>
+<div class="space-y-4 border-t border-stone-800 pt-5" data-reveal="text">
+<div class="flex justify-between items-baseline">
+<span class="tracking-widest text-sm text-stone-200">暁ブレンド <span class="text-[11px] text-stone-500">（ホット／アイス）</span></span>
+<span class="font-serif tracking-widest text-sm text-stone-300 font-medium">¥550</span>
+</div>
+<div class="flex justify-between items-baseline border-t border-stone-800/60 pt-3">
+<span class="tracking-widest text-sm text-stone-200">カフェラテ <span class="text-[11px] text-stone-500">（ホット／アイス）</span></span>
+<span class="font-serif tracking-widest text-sm text-stone-300 font-medium">¥650</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section class="bg-[#f5efe6] py-20 text-neutral-800" id="about">
+<div class="max-w-[1240px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+<div class="lg:col-span-4 pr-4">
+<h2 class="text-2xl font-medium tracking-widest text-neutral-900 mb-6" data-reveal="text">お店について</h2>
+<h3 class="text-lg font-normal tracking-wider text-neutral-800 leading-relaxed mb-6" data-reveal="text">
+            暁の光とともに、<br>パンを焼く。
+          </h3>
+<div class="text-xs text-stone-700 leading-loose space-y-4 font-light tracking-wide">
+<p data-reveal="text">
+              「暁（あかつき）」は、<br>
+              一日の始まりを、少し特別なものにする<br>
+              パンと珈琲の店です。
+            </p>
+<p data-reveal="text">
+              国産小麦をはじめ、素材の声に耳を傾け、<br>
+              時間をかけた発酵で、<br>
+              やさしく深い味わいを追求しています。
+            </p>
+</div>
+<div class="mt-8">
+<span class="red-seal text-xs px-1.5 py-1">暁</span>
+</div>
+</div>
+
+<div class="lg:col-span-4">
+<div class="relative overflow-hidden rounded-sm shadow-md aspect-square bg-stone-200 dawn-frame">
+<img alt="朝焼けの山並みと昇る太陽の風景" class="w-full h-full object-cover" src="assets/images/09.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="dawn">
+</div>
+</div>
+
+<div class="lg:col-span-4 lg:pl-4">
+<h3 class="text-base font-medium tracking-wider text-neutral-900 mb-8" data-reveal="text">
+            暁の、朝の営み <span class="text-xs font-light text-stone-500 ml-1">― 焼きたてのパンが並ぶまで ―</span>
+</h3>
+
+<div class="relative border-l border-stone-300 ml-3 space-y-7 pb-2 text-xs morning-timeline">
+
+<div class="relative pl-6" data-reveal="timeline">
+<span class="absolute -left-1.5 top-1 w-3 h-3 rounded-full border-2 border-stone-500 bg-[#f5efe6]"></span>
+<div class="flex items-baseline gap-3 mb-1">
+<span class="font-mono text-stone-900 font-semibold">4:00</span>
+<span class="text-neutral-900 font-medium tracking-wider">仕込み</span>
+</div>
+<p class="text-stone-600 font-light text-[11px] leading-relaxed">
+                その日のパンの生地を仕込み、ゆっくりと発酵を進めます。
+              </p>
+</div>
+
+<div class="relative pl-6" data-reveal="timeline">
+<span class="absolute -left-1.5 top-1 w-3 h-3 rounded-full border-2 border-stone-500 bg-[#f5efe6]"></span>
+<div class="flex items-baseline gap-3 mb-1">
+<span class="font-mono text-stone-900 font-semibold">6:00</span>
+<span class="text-neutral-900 font-medium tracking-wider">発酵</span>
+</div>
+<p class="text-stone-600 font-light text-[11px] leading-relaxed">
+                時間をかけて、味わいと香りを育てます。
+              </p>
+</div>
+
+<div class="relative pl-6" data-reveal="timeline">
+<span class="absolute -left-1.5 top-1 w-3 h-3 rounded-full border-2 border-stone-500 bg-[#f5efe6]"></span>
+<div class="flex items-baseline gap-3 mb-1">
+<span class="font-mono text-stone-900 font-semibold">7:00</span>
+<span class="text-neutral-900 font-medium tracking-wider">焼成</span>
+</div>
+<p class="text-stone-600 font-light text-[11px] leading-relaxed">
+                一つひとつ、丁寧に焼き上げます。
+              </p>
+</div>
+
+<div class="relative pl-6" data-reveal="timeline">
+<span class="absolute -left-1.5 top-1 w-3 h-3 rounded-full border-2 border-stone-500 bg-[#f5efe6]"></span>
+<div class="flex items-baseline gap-3 mb-1">
+<span class="font-mono text-stone-900 font-semibold">8:00</span>
+<span class="text-neutral-900 font-medium tracking-wider">開店</span>
+</div>
+<p class="text-stone-600 font-light text-[11px] leading-relaxed">
+                焼きたてのパンと、淹れたての珈琲でお迎えします。
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><section class="bg-[#121314] text-stone-200 py-20 border-t border-stone-800" id="access">
+<div class="max-w-[1240px] mx-auto px-6">
+
+<div class="mb-14 rounded-sm overflow-hidden border border-stone-800 shadow-2xl max-h-[380px] store-frame">
+<img alt="木の引き戸に「暁」の暖簾がかかる店先のイメージ" class="w-full h-full object-cover object-center max-h-[380px]" src="assets/images/10.jpg" width="512" height="384" loading="lazy" decoding="async" data-reveal="store">
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+<div class="lg:col-span-6 pr-4" id="visit" tabindex="-1">
+<h2 class="text-2xl font-normal tracking-widest text-white mb-8" data-reveal="text">店舗情報・アクセス</h2><p class="preview-note" data-reveal="text">店舗情報は、サイト案のための見本です。</p>
+<div class="space-y-6 text-xs text-stone-300 font-light visit-details">
+
+<div class="flex items-start gap-4">
+<svg class="w-4 h-4 text-stone-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div class="text-white text-sm font-medium tracking-wider">暁 AKATSUKI</div>
+<div class="text-[10px] text-stone-500 tracking-widest mt-0.5">BREAD &amp; COFFEE</div>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<svg class="w-4 h-4 text-stone-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+<path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div><div>所在地（見本）</div><div>東京都渋谷区上原周辺を想定</div></div>
+</div>
+
+<div class="flex items-start gap-4">
+<svg class="w-4 h-4 text-stone-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<rect height="18" rx="2" stroke-width="1.5" width="18" x="3" y="4"></rect>
+<path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div>定休日</div>
+<div class="text-white">毎週月曜日</div>
+<div class="text-[10px] text-stone-500">（祝日の場合は翌火曜日）</div>
+</div>
+</div>
+
+<div class="flex items-start gap-4">
+<svg class="w-4 h-4 text-stone-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<circle cx="12" cy="12" r="9" stroke-width="1.5"></circle>
+<path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<div>
+<div>営業時間</div>
+<div class="text-white font-mono">8:00 – 18:00</div>
+<div class="text-[10px] text-stone-500">（パンが売り切れ次第終了）</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="lg:col-span-6 flex flex-col justify-between">
+
+<div class="relative bg-[#e6dfd5] rounded-sm p-4 text-stone-800 shadow-inner overflow-hidden border border-stone-700/50 aspect-[4/3] flex flex-col justify-center items-center access-map" role="img" aria-label="最寄り駅と店の位置関係を示した見本の地図">
+
+<svg class="absolute inset-0 w-full h-full text-stone-300/80 stroke-current" fill="none" stroke-width="6" aria-hidden="true" focusable="false">
+<path d="M-20 40 L450 180" stroke="#f2ece4" stroke-width="12"></path>
+<path d="M120 -20 L160 300" stroke="#f2ece4" stroke-width="10"></path>
+<path d="M-10 210 L450 250" stroke="#fff" stroke-dasharray="4,4" stroke-width="4"></path>
+<path d="M220 80 L350 220" stroke="#f2ece4" stroke-width="8"></path>
+</svg>
+
+<div class="absolute top-[35%] right-[25%] flex flex-col items-center">
+<div class="bg-black text-white px-2.5 py-1 text-[11px] tracking-wider rounded shadow-lg flex items-center gap-1 font-serif">
+<span>暁</span>
+<span class="text-[8px] text-stone-400">AKATSUKI</span>
+</div>
+<div class="w-2 h-2 bg-red-600 rounded-full mt-1 border border-white"></div>
+</div>
+
+<div class="absolute bottom-[20%] left-[20%] bg-white/90 border border-stone-400 px-2 py-0.5 text-[10px] tracking-wider text-stone-700 font-mono shadow-sm">最寄り駅（イメージ）</div>
+</div>
+
+<div class="mt-4 pt-3 flex flex-col sm:flex-row sm:items-center justify-between text-xs text-stone-400 border-t border-stone-800/80">
+<div class="flex items-center gap-2">
+<svg class="w-4 h-4 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<span>最寄り駅から徒歩5分を想定</span>
+</div>
+<span class="map-caption">地図はイメージです。</span>
+</div>
+</div>
+</div>
+</div>
+</section></main>
+
+<footer class="bg-[#0a0a0b] text-neutral-400 border-t border-stone-900 py-12 text-xs">
+<div class="max-w-[1240px] mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+
+<div class="flex items-center gap-4">
+<span class="text-2xl font-normal tracking-wider text-white">暁</span>
+<div class="text-[9px] tracking-[0.25em] text-neutral-400 border-l border-neutral-800 pl-3">
+          AKATSUKI
+          <div class="text-[8px] text-neutral-500 tracking-[0.15em]">BREAD &amp; COFFEE</div>
+</div>
+</div>
+
+<nav class="flex flex-wrap items-center justify-center gap-6 text-[12px] tracking-widest text-neutral-400" aria-label="フッターの目次">
+<a class="hover:text-stone-200 transition" href="#hero">ホーム</a>
+<a class="hover:text-stone-200 transition" href="#bread">今日のパン</a>
+<a class="hover:text-stone-200 transition" href="#coffee">珈琲</a>
+<a class="hover:text-stone-200 transition" href="#about">お店について</a>
+<a class="hover:text-stone-200 transition" href="#access">店舗情報・アクセス</a>
+</nav>
+
+<div class="text-[11px] text-neutral-500 tracking-widest font-light text-center md:text-right">
+        朝のひとときを、<br class="hidden sm:inline">
+        特別なものにするパンと、珈琲。
+      </div>
+</div>
+<div class="max-w-[1240px] mx-auto px-6 mt-8"><p class="text-[11px] leading-relaxed text-neutral-500 tracking-wider text-center md:text-left">パンと珈琲「暁（あかつき）」は実在しません。Web制作の見本として作った架空のベーカリーで、店名・所在地・価格・営業時間・受付状況はすべて架空です。写真はこのサイト案のために生成した画像です。</p></div></footer>
+
+<dialog id="pickup-dialog" class="pickup-dialog" aria-labelledby="pickup-title">
+  <div class="pickup-header">
+    <div>
+      <p class="pickup-overline">暁 AKATSUKI</p>
+      <h2 id="pickup-title">パンのお取り置き</h2>
+    </div>
+    <button class="pickup-close" type="button" data-close-pickup="" aria-label="閉じる" autofocus="">×</button>
+  </div>
+  <p class="pickup-note">商品と受け取り時間を選べるデモです。入力内容は保存・送信されません。</p>
+  <form id="pickup-form" method="dialog">
+    <label for="pickup-bread">パンを選ぶ</label>
+    <select id="pickup-bread" name="bread" required="">
+      <option value="">選択してください</option>
+      <option value="角食パン" data-price="480">角食パン（¥480）</option>
+<option value="塩バターロール" data-price="240">塩バターロール（¥240）</option>
+<option value="バゲット" data-price="360" disabled="">バゲット（受付終了）</option>
+<option value="カンパーニュ" data-price="680">カンパーニュ（¥680）</option>
+<option value="くるみレーズン" data-price="420" disabled="">くるみレーズン（受付終了）</option>
+<option value="あんバターサンド" data-price="380">あんバターサンド（¥380）</option>
+    </select>
+    <div class="pickup-pair">
+      <div>
+        <label for="pickup-quantity">個数</label>
+        <select id="pickup-quantity" name="quantity" required="">
+          <option value="1">1個</option><option value="2">2個</option><option value="3">3個</option>
+          <option value="4">4個</option><option value="5">5個</option><option value="6">6個</option>
+        </select>
+      </div>
+      <div>
+        <label for="pickup-time">受け取り時間</label>
+        <select id="pickup-time" name="time" required="">
+          <option value="">時間を選ぶ</option>
+          <option>11:00</option><option>12:00</option><option>14:00</option><option>16:00</option>
+        </select>
+      </div>
+    </div>
+    <button class="pickup-primary" type="submit">選んだ内容を確認</button>
+  </form>
+  <section id="pickup-result" hidden="" aria-labelledby="pickup-result-title">
+    <h3 id="pickup-result-title" tabindex="-1">お取り置き内容（見本）</h3>
+    <dl>
+      <div><dt>パン</dt><dd id="pickup-product"></dd></div>
+      <div><dt>受け取り</dt><dd id="pickup-receive"></dd></div>
+      <div><dt>合計</dt><dd id="pickup-total"></dd></div>
+    </dl>
+    <div class="pickup-result-actions">
+      <button type="button" id="pickup-edit">選び直す</button>
+      <button class="pickup-primary" type="button" data-close-pickup="">閉じる</button>
+    </div>
+  </section>
+</dialog>
+</body></html>
