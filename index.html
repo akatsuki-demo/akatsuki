@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="assets/layout.css">
 <link rel="stylesheet" href="assets/site.css">
 <script defer="" src="assets/site.js"></script>
+<script defer="" src="sheet-sync.js" data-csv="https://docs.google.com/spreadsheets/d/e/2PACX-1vQsyknBwogVL1SqH6KhMdPb0u-HSBsMf4ukPfJamYy-rq-BWFKoxLRkoySp2VErd4Lyu7t4xM2zKNT5/pub?output=csv"></script>
 </head>
 <body class="bg-sumi text-neutral-800 antialiased selection:bg-stone-700 selection:text-white">
 
@@ -89,7 +90,8 @@
       </div>
     </div>
   </div>
-<div class="bakery-loader" aria-hidden="true" hidden=""><div><span class="loading-seal">暁</span><span class="loading-name">AKATSUKI</span><span class="loading-line"></span></div></div></section><section class="bg-[#0b0c0d] border-y border-stone-800/80 text-stone-300 text-xs py-4 day-notices">
+<div class="bakery-loader" aria-hidden="true" hidden=""><div><span class="loading-seal">暁</span><span class="loading-name">AKATSUKI</span><span class="loading-line"></span></div></div></section><div class="bg-[#0b0c0d] text-stone-300 text-xs py-4 text-center" data-sheet-box hidden><div class="font-medium text-white tracking-widest" data-sheet="お知らせ" data-sheet-hide-empty></div></div>
+<section class="bg-[#0b0c0d] border-y border-stone-800/80 text-stone-300 text-xs py-4 day-notices">
 <div class="max-w-[1240px] mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center notice-grid">
 
 <div class="flex items-center gap-3">
@@ -99,7 +101,7 @@
 </svg>
 <div>
 <div class="text-[11px] text-stone-400 tracking-wider">営業時間（見本）</div>
-<div class="font-medium text-white tracking-widest">8:00 – 18:00</div>
+<div class="font-medium text-white tracking-widest" data-sheet="営業時間">8:00 – 18:00</div>
 <div class="text-[10px] text-stone-500">パンがなくなり次第終了</div>
 </div>
 </div>
@@ -410,7 +412,7 @@
 </svg>
 <div>
 <div>営業時間</div>
-<div class="text-white font-mono">8:00 – 18:00</div>
+<div class="text-white font-mono" data-sheet="営業時間">8:00 – 18:00</div>
 <div class="text-[10px] text-stone-500">（パンが売り切れ次第終了）</div>
 </div>
 </div>
